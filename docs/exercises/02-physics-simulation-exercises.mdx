@@ -1,0 +1,77 @@
+---
+sidebar_position: 1
+title: Physics Simulation (Digital Twin) Exercises
+---
+
+# Physics Simulation (Digital Twin) Exercises
+
+## Multiple Choice Questions
+
+1.  What is a "digital twin" in the context of robotics?
+    A) A pair of identical robots.
+    B) A virtual representation of a physical robot or system.
+    C) A backup hard drive for robot data.
+    D) A robot that can mimic human movements perfectly.
+    <details>
+      <summary>Answer</summary>
+      B) A virtual representation of a physical robot or system.
+    </details>
+
+2.  Which of the following is NOT a common use case for physics simulators in robotics?
+    A) Testing control algorithms without damaging hardware.
+    B) Training machine learning models for robot perception.
+    C) Manufacturing physical robot parts.
+    D) Rapid prototyping of robot designs.
+    <details>
+      <summary>Answer</summary>
+      C) Manufacturing physical robot parts.
+    </details>
+
+## Short Answer Questions
+
+1.  Briefly describe one advantage of using a physics simulator over real-world testing for robot development.
+    <details>
+      <summary>Suggested Answer</summary>
+      Physics simulators allow for safe and repeatable testing of robot behavior without the risk of damaging expensive hardware or endangering people. They can also accelerate development by allowing faster iteration and testing in various simulated environments.
+    </details>
+
+2.  What is the role of a URDF file in robotic simulation?
+    <details>
+      <summary>Suggested Answer</summary>
+      A URDF (Unified Robot Description Format) file is an XML format used in ROS to describe the kinematic and dynamic properties of a robot, including its joints, links, and visual/collision geometry. Simulators like Gazebo use URDF to correctly model and render the robot.
+    </details>
+
+## Fill-in-the-Blanks
+
+1.  Gazebo is a popular __________ simulator used extensively in ROS.
+    <details>
+      <summary>Answer</summary>
+      robotics
+    </details>
+
+2.  A __________ twin is a virtual model designed to accurately reflect a physical object.
+    <details>
+      <summary>Answer</summary>
+      digital
+    </details>
+
+## Hands-on Exercises
+
+### Exercise: Launch a Simple Robot in Gazebo
+
+**Goal**: Launch a pre-defined robot model in the Gazebo simulator.
+
+**Instructions**:
+
+1.  Ensure you have a ROS 2 and Gazebo environment set up.
+2.  Open a terminal and source your ROS 2 setup.
+3.  Launch a simple Gazebo world with a robot (e.g., the `gazebo_ros_pkgs` tutorial robot):
+    ```bash
+    ros2 launch gazebo_ros_pkgs gazebo_ros_diff_drive.launch.py
+    ```
+    (Note: The exact launch file might vary depending on your ROS 2 and Gazebo installation. You may need to adapt this command to a readily available simple robot launch.)
+4.  Observe the robot in the Gazebo GUI that opens.
+
+**Required Deliverables**:
+-   A screenshot of the Gazebo simulator window showing the launched robot.
+-   Identify the name of the robot model that was launched.

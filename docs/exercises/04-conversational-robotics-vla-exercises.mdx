@@ -1,0 +1,76 @@
+---
+sidebar_position: 1
+title: Conversational Robotics (VLA) Exercises
+---
+
+# Conversational Robotics (VLA) Exercises
+
+## Multiple Choice Questions
+
+1.  What does VLA stand for in the context of robotics?
+    A) Virtual Learning Assistant
+    B) Vision-Language-Action
+    C) Voice-Controlled Logistics Agent
+    D) Versatile Linguistic Automation
+    <details>
+      <summary>Answer</summary>
+      B) Vision-Language-Action
+    </details>
+
+2.  Which AI component is typically responsible for understanding spoken commands in a conversational robot?
+    A) Large Language Model (LLM)
+    B) Visual Perception Module
+    C) Voice Interface (Speech-to-Text)
+    D) Robot Control System
+    <details>
+      <summary>Answer</summary>
+      C) Voice Interface (Speech-to-Text)
+    </details>
+
+## Short Answer Questions
+
+1.  Describe how a Large Language Model (LLM) contributes to the "Cognitive Planning" aspect of conversational robotics.
+    <details>
+      <summary>Suggested Answer</summary>
+      An LLM can interpret high-level natural language instructions from a user and break them down into a sequence of actionable steps or sub-goals that the robot can execute. It can also handle disambiguation, context understanding, and adapt its "plan" based on user feedback, effectively acting as the robot's "brain" for high-level decision-making.
+    </details>
+
+2.  What is the "language-to-action bridge" in VLA systems?
+    <details>
+      <summary>Suggested Answer</summary>
+      The language-to-action bridge is the crucial component that translates the semantic understanding derived from natural language (e.g., from an LLM) into concrete, executable robot commands or actions. It converts abstract intentions into specific joint movements, gripper commands, or navigation goals that the robot's physical control system can understand and perform.
+    </details>
+
+## Fill-in-the-Blanks
+
+1.  __________ learning enables robots to learn from diverse multimodal data, including vision and language.
+    <details>
+      <summary>Answer</summary>
+      Multimodal
+    </details>
+
+2.  The ability of a robot to understand and respond to human speech is facilitated by a __________ interface.
+    <details>
+      <summary>Answer</summary>
+      voice
+    </details>
+
+## Hands-on Exercises
+
+### Exercise: Simulate a Simple Voice Command with a VLA Concept
+
+**Goal**: Outline a hypothetical scenario and the steps a VLA system would take to execute a simple voice command.
+
+**Instructions**:
+
+1.  Imagine a robot in a kitchen environment.
+2.  The user says: "Robot, please grab the red apple from the counter and put it in the bowl."
+3.  Outline the high-level steps a VLA system (involving speech recognition, LLM, vision, and action planning) would follow to complete this task.
+
+**Required Deliverables**:
+-   A text description outlining the sequence of events and the role of each VLA component. For example:
+    1.  **Speech-to-Text**: User's voice command converted to text.
+    2.  **LLM (Cognitive Planning)**: Text command interpreted, broken into sub-goals (locate apple, grasp apple, locate bowl, place apple in bowl), and generates a high-level plan.
+    3.  **Visual Perception**: Robot uses cameras to identify "red apple" and "bowl" on the "counter."
+    4.  **Language-to-Action Bridge**: Translates plan into low-level robot movements.
+    5.  **Robot Control**: Executes movements to grasp and place the apple.

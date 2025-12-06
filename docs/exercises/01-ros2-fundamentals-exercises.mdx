@@ -1,0 +1,86 @@
+---
+sidebar_position: 1
+title: ROS 2 Fundamentals Exercises
+---
+
+# ROS 2 Fundamentals Exercises
+
+## Multiple Choice Questions
+
+1.  What is the primary communication mechanism in ROS 2?
+    A) TCP Sockets
+    B) DDS (Data Distribution Service)
+    C) HTTP Requests
+    D) Shared Memory
+    <details>
+      <summary>Answer</summary>
+      B) DDS (Data Distribution Service)
+    </details>
+
+2.  Which ROS 2 concept represents an executable unit of computation?
+    A) Topic
+    B) Service
+    C) Node
+    D) Message
+    <details>
+      <summary>Answer</summary>
+      C) Node
+    </details>
+
+## Short Answer Questions
+
+1.  Explain the difference between a ROS 2 Topic and a ROS 2 Service.
+    <details>
+      <summary>Suggested Answer</summary>
+      A ROS 2 Topic is used for asynchronous, many-to-many communication where data flows in one direction (publisher to subscriber). A ROS 2 Service is used for synchronous, request-response communication between a client and a server, typically for short-duration tasks that require a response.
+    </details>
+
+2.  What is the purpose of a ROS 2 `launch` file?
+    <details>
+      <summary>Suggested Answer</summary>
+      A ROS 2 `launch` file is used to define and manage the startup of multiple ROS 2 nodes and other configurations (like parameters, remapping topics) in a coordinated way, simplifying the deployment of complex systems.
+    </details>
+
+## Fill-in-the-Blanks
+
+1.  The command `ros2 __________ list` shows all active nodes in the ROS 2 graph.
+    <details>
+      <summary>Answer</summary>
+      node
+    </details>
+
+2.  A ROS 2 __________ contains the definition of a data structure used for messaging.
+    <details>
+      <summary>Answer</summary>
+      message
+    </details>
+
+## Hands-on Exercises
+
+### Exercise: Inspect a Running ROS 2 System
+
+**Goal**: Use ROS 2 command-line tools to inspect a basic ROS 2 setup.
+
+**Instructions**:
+
+1.  Open two terminal windows.
+2.  In the first terminal, start the ROS 2 `talker` node:
+    ```bash
+    ros2 run demo_nodes_cpp talker
+    ```
+3.  In the second terminal, list all active ROS 2 nodes:
+    ```bash
+    ros2 node list
+    ```
+4.  In the second terminal, list all active ROS 2 topics:
+    ```bash
+    ros2 topic list
+    ```
+5.  In the second terminal, echo the data from the `/topic` topic:
+    ```bash
+    ros2 topic echo /topic
+    ```
+
+**Required Deliverables**:
+-   A screenshot of your second terminal showing the output of `ros2 node list`, `ros2 topic list`, and `ros2 topic echo /topic`.
+-   A brief explanation (1-2 sentences) of what the `demo_nodes_cpp talker` node is doing.

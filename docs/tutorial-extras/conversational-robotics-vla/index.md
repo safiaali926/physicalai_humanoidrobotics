@@ -1,0 +1,3 @@
+# Conversational Robotics and Vision-Language-Action (VLA)
+
+Welcome to the chapter on Conversational Robotics and Vision-Language-Action (VLA). This chapter will explore how Large Language Models (LLMs) and speech models enable robots to understand high-level natural language commands and execute them as a sequence of low-level actions. We will detail the VLA pipeline, the role of OpenAI Whisper for Voice-to-Action recognition, cognitive planning, and integration within the ROS 2 framework.
